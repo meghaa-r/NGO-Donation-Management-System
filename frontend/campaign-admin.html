@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hope Foundation</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto&display.swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dashboard-body">
+  <nav class="navbar">
+    <div><a href="dashboard.html"><span class="material-icons">volunteer_activism</span> Hope Foundation</a></div> 
+    <div><a href="volunteer.html">Volunteer</a></div>
+    <div><a href="admin.html">Donors</a></div>
+    <div><a href="volunteer-admin.html">Volunteers</a></div>
+    <div><a href="recipient-admin.html">Recipients</a></div>
+    <div><a href="campaign-admin.html">Campaigns</a></div>
+  </nav>
+
+  <main class="dashboard-content">
+    
+    <section class="card">
+      <h3><span class="material-icons">add_location_alt</span> Add New Campaign</h3>
+      <p>Add a new campaign event. The Campaign ID will be auto-generated.</p>
+      
+      <label for="add-camp-date">Campaign Date:</label>
+      <input type="date" id="add-camp-date" required />
+      <input type="text" id="add-camp-address" placeholder="Campaign Address" required />
+      
+      <button class="mui-btn" id="add-campaign-btn">
+        <span class="material-icons">save</span> Add Campaign
+      </button>
+      <p id="add-campaign-message"></p>
+    </section>
+
+    <section class="card admin-table-container">
+      <h3><span class="material-icons">list_alt</span> Manage Campaigns</h3>
+      <p id="campaign-message" style="color: green;"></p>
+      <table class="admin-table">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Date</th>
+            <th>Address</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="campaigns-table-body">
+          </tbody>
+      </table>
+    </section>
+    
+    <section class="card">
+        <h3><span class="material-icons">person_add</span> Assign Volunteer to Campaign</h3>
+        <p>Assign an existing volunteer to an existing campaign.</p>
+        
+        <input type="number" id="assign-vol-id" placeholder="Volunteer ID" required />
+        <input type="number" id="assign-camp-id" placeholder="Campaign ID" required />
+        
+        <button class="mui-btn" id="assign-volunteer-btn">
+          <span class="material-icons">link</span> Assign
+        </button>
+        <p id="assign-message"></p>
+      </section>
+
+    <section class="card admin-table-container">
+      <h3><span class="material-icons">group</span> Current Assignments</h3>
+      <p id="assignment-message" style="color: green;"></p>
+      <table class="admin-table">
+        <thead>
+          <tr>
+            <th>Volunteer ID</th>
+            <th>Campaign ID</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="assignments-table-body">
+          </tbody>
+      </table>
+    </section>
+
+  </main>
+
+  <div id="update-modal-campaign" class="modal-overlay" style="display: none;">
+    <div class="card modal-content">
+      <span class="close-modal" id="close-modal-btn-campaign">&times;</span>
+      <h3>Edit Campaign</h3>
+      <form id="update-campaign-form">
+        <input type="hidden" id="update-camp-id">
+        <label for="update-camp-date">Campaign Date:</label>
+        <input type="date" id="update-camp-date" required />
+        <label for="update-camp-address">Address:</label>
+        <input type="text" id="update-camp-address" required />
+        <button type="submit" class="mui-btn">
+          <span class="material-icons">save</span> Save Changes
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <p><span class="material-icons">copyright</span> 2025 Hope Foundation | Together We Rise</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

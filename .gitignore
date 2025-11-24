@@ -1,0 +1,11 @@
+# backend
+backend/node_modules/
+backend/.env
+backend/*.env
+
+# general
+node_modules/
+.env
+.env.*
+.DS_Store
+.vscode/

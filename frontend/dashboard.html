@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hope Foundation</title>
+
+  <!-- Material UI + Icons -->
+   
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+  <link rel="stylesheet" href="style.css" />
+  
+  
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+
+</head>
+<body class="dashboard-body">
+  <nav class="navbar">
+    <div><a href="dashboard.html"><span class="material-icons">volunteer_activism</span> Hope Foundation</a></div> 
+    <div><a href="volunteer.html">Volunteer</a></div>
+    <div><a href="admin.html">Donors</a></div>
+    <div><a href="volunteer-admin.html">Volunteers</a></div>
+    <div><a href="recipient-admin.html">Recipients</a></div>
+    <div><a href="campaign-admin.html">Campaigns</a></div>
+  </nav>
+
+  <main class="dashboard-content">
+    <section class="card">
+  <h3><span class="material-icons">account_balance_wallet</span> Total Donations</h3>
+  <p class="highlight" id="total-donations-amount">₹ 20000</p>
+</section>
+
+    <section class="card">
+      <h3><span class="material-icons">campaign</span> Ongoing Campaigns</h3>
+      <ul>
+        <li><span class="material-icons">restaurant</span> Feed 1000 Families</li>
+        <li><span class="material-icons">school</span> Educate Underprivileged Kids</li>
+        <li><span class="material-icons">elderly</span> Support Old Age Homes</li>
+      </ul>
+      
+    </section>
+    <section class="card">
+  <h3><span class="material-icons">bar_chart</span> Top 5 Donors</h3>
+  <div class="chart-container">
+    <canvas id="topDonorsChart"></canvas>
+  </div>
+</section>
+
+    <section class="card">
+      <h3><span class="material-icons">payments</span> Donate Now</h3>
+      <input type="text" id="donor-name" placeholder="Enter your Name" />
+      <input type="text" id="donor-address" placeholder="Enter your address" />
+      <input type="email" id="donor-email" placeholder="Enter your Email" />
+      <input type="tel" id="donor-phone" placeholder="Enter your Phone Number" />
+      <input type="number" id="donation-amount" placeholder="Enter amount (₹)" />
+      <select name="payment" id="payment-method">
+        <option value="" disabled selected>Choose a payment method</option>
+        <option value="credit-card">Credit Card</option>
+        <option value="paypal">PayPal</option>
+        <option value="upi">UPI</option>
+        <option value="net-banking">Net Banking</option>
+        </select>
+      <button class="mui-btn" onclick="makeDonation()">
+        <span class="material-icons">favorite</span> Donate
+      </button>
+      <p id="thank-you"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p><span class="material-icons">copyright</span> 2025 Hope Foundation | Together We Rise</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

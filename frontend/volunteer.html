@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hope Foundation</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dashboard-body">
+ <nav class="navbar">
+    <div><a href="dashboard.html"><span class="material-icons">volunteer_activism</span> Hope Foundation</a></div> 
+    <div><a href="volunteer.html">Volunteer</a></div>
+    <div><a href="admin.html">Donors</a></div>
+    <div><a href="volunteer-admin.html">Volunteers</a></div>
+    <div><a href="recipient-admin.html">Recipients</a></div>
+    <div><a href="campaign-admin.html">Campaigns</a></div>
+  </nav>
+  <main class="dashboard-content">
+    <section class="card">
+      <h3><span class="material-icons">pan_tool</span> Join Us!</h3>
+      <p>Fill out the form below to register as a volunteer.</p>
+      
+      <input type="text" id="vol-fname" placeholder="First Name" required />
+      <input type="text" id="vol-mname" placeholder="Middle Name (Optional)" />
+      <input type="text" id="vol-lname" placeholder="Last Name" required />
+      
+      <label for="vol-dob">Date of Birth:</label>
+      <input type="date" id="vol-dob" required />
+      
+      <input type="number" id="vol-age" placeholder="Age" required />
+      <input type="email" id="vol-email" placeholder="Email" required />
+      <input type="tel" id="vol-phone" placeholder="Phone Number" required />
+      
+      <button class="mui-btn" id="register-volunteer-btn">
+        <span class="material-icons">how_to_reg</span> Register
+      </button>
+      <p id="register-message"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p><span class="material-icons">copyright</span> 2025 Hope Foundation | Together We Rise</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
